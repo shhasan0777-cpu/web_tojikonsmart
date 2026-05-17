@@ -1,0 +1,516 @@
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TOJIKONSMART — Академия торговли на маркетплейсах</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Стили -->
+    <link rel="stylesheet" href="style.css" />
+    </head>
+    <body id="top">
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="header-left">
+    <button type="button" id="hamburger" class="hamburglar is-closed">
+      <div class="burger-icon">
+        <div class="burger-container">
+          <span class="burger-bun-top"></span>
+          <span class="burger-filling"></span>
+          <span class="burger-bun-bot"></span>
+        </div>
+      </div>
+    </button>
+
+    <a href="#top" class="logo">
+    <img src="https://cdn.corenexis.com/files/c/3774536720.png" alt="TOJIKONSMART" class="logo-icon">
+    <span>TOJIKON</span>SMART
+    </a>
+  </div>
+
+  <nav class="header-nav">
+    <a href="#courses">Курсы</a>
+    <a href="#services">Услуги</a>
+    <a href="#about">О нас</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#blog">Полезное</a>
+  </nav>
+
+  <div class="header-right">
+    <div class="header-actions">
+      <a href="#" class="register-link">Регистрация</a>
+      <a href="#" class="login-btn">Вход</a>
+    </div>
+  </div>
+</header>
+<!-- ===== BURGER MENU ===== -->
+<div class="menu-overlay" id="menuOverlay">
+  <div class="menu-panel">
+    <!-- кнопка закрытия -->
+    <button type="button" class="menu-close" id="menuClose">
+      <span></span><span></span>
+    </button>
+
+    <div class="menu-subtitle" data-i18n="menu_nav">Навигация</div>
+
+    <!-- ссылки навигации -->
+    <nav class="menu-links">
+      <a href="#courses" data-i18n="nav_courses">Курсы</a>
+      <a href="#services" data-i18n="nav_services">Услуги</a>
+      <a href="#about"   data-i18n="nav_about">О нас</a>
+      <a href="#reviews" data-i18n="nav_reviews">Отзывы</a>
+      <a href="#blog"    data-i18n="nav_blog">Полезное</a>
+    </nav>
+
+    <!-- блок аккаунта -->
+    <div class="menu-bottom-links">
+    <a href="#" class="menu-account-link" data-i18n="nav_account">Личный кабинет</a>
+    <a href="#" class="menu-login-btn" data-i18n="nav_login">Вход / Регистрация</a>
+    </div>
+
+    <!-- чтобы низ прижимался к нижней границе -->
+    <div class="menu-spacer"></div>
+
+    <!-- НИЖНИЙ БЛОК: языки, тема, соцсети, телефон, офис -->
+    <div class="menu-extra">
+      <!-- языки -->
+      <div class="language-list">
+        <a href="#" class="lang active" data-lang="ru"><span>RU</span> Русский</a>
+        <a href="#" class="lang" data-lang="en"><span>EN</span> English</a>
+        <a href="#" class="lang" data-lang="tj"><span>TJ</span> Тоҷикӣ</a>
+      </div>
+
+        <!-- переключатель темы -->
+        <button type="button" class="theme-toggle" id="themeToggle">
+        <div class="theme-toggle-icon">
+            <i class="fa-solid fa-sun theme-sun"></i>
+            <i class="fa-solid fa-moon theme-moon"></i>
+        </div>
+        <span class="theme-text" data-i18n="theme_label">Дневной режим</span>
+        </button>
+
+      <!-- соцсети: очередь с раскрытием -->
+      <div class="social-icons">
+        <a href="https://wa.me/79269261946" target="_blank" class="social-btn whatsapp">
+          <i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span>
+        </a>
+        <a href="https://t.me/tojikonwb" target="_blank" class="social-btn telegram">
+          <i class="fa-brands fa-telegram"></i><span>Telegram</span>
+        </a>
+        <a href="https://vk.com/tswb_marketplace" target="_blank" class="social-btn vk">
+          <i class="fa-brands fa-vk"></i><span>VK</span>
+        </a>
+      </div>
+
+      <!-- номер телефона всегда раскрыт -->
+      <a href="tel:+79269261946" class="social-phone-row">
+        <div class="social-phone-icon">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <span class="social-phone-text">+7 926 926-19-46</span>
+      </a>
+
+        <!-- кликабельная ссылка на Яндекс.Карты -->
+        <a href="https://yandex.ru/maps/21651/kotelniki/house/asfaltovaya_ulitsa_21k2/Z04YfgFiTkEGQFtvfXp1dnxiZA==/?ll=37.862741%2C55.647010&z=17"
+           target="_blank"
+           class="office-link">
+          <div class="office-pin">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <span class="office-inline-text" data-i18n="office_label">Наш офис</span>
+        </a>
+
+        <!-- попап с мини‑картой, открывается вверх -->
+        <div class="office-popup office-popup-map office-popup-up">
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?ll=37.862741%2C55.647010&z=17&pt=37.862741,55.647010,pm2gnm"
+            frameborder="0"
+            allowfullscreen="true">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>    <!-- ===== HERO ===== -->
+    <section class="hero">
+    <div class="hero-badge">🎓 Академия онлайн-торговли</div>
+    <h1>Торгуй на маркетплейсах<br><span class="accent">с нуля до прибыли</span></h1>
+    <p class="hero-desc">Обучаем таджикоязычное сообщество зарабатывать на Wildberries и Ozon. Проверенные курсы, реальные наставники, гарантия результата.</p>
+    <div class="hero-actions">
+        <a href="#courses" class="btn-primary">Смотреть курсы <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="https://wa.me/79269261946" class="btn-secondary"><i class="fa-brands fa-whatsapp"></i> Написать в WhatsApp</a>
+    </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <div class="stats-strip">
+    <div class="stats-inner">
+        <div class="stat-item">
+        <div class="stat-num">3+</div>
+        <div class="stat-label">лет опыта на маркетплейсах</div>
+        </div>
+        <div class="stat-item">
+        <div class="stat-num">500+</div>
+        <div class="stat-label">выпускников академии</div>
+        </div>
+        <div class="stat-item">
+        <div class="stat-num">1+ млрд</div>
+        <div class="stat-label">оборот студентов</div>
+        </div>
+    </div>
+    </div>
+
+    <!-- ===== COURSES ===== -->
+    <section id="courses">
+    <div class="container">
+        <div class="section-header">
+        <div class="section-tag">🎓 Обучение</div>
+        <h2 class="section-title">Онлайн-курсы</h2>
+        <p class="section-sub">Выберите подходящий формат обучения</p>
+        </div>
+
+        <div class="tabs">
+        <button class="tab-btn active" data-tab="all">Все</button>
+        <button class="tab-btn" data-tab="wb">WB</button>
+        <button class="tab-btn" data-tab="services">Услуги</button>
+        <button class="tab-btn" data-tab="free">Бесплатно</button>
+        </div>
+
+        <div class="cards-grid" id="cardsContainer">
+
+        <div class="course-card" data-tabs="all wb">
+            <div class="card-top">
+            <span class="card-badge open">Запись открыта</span>
+            <div class="card-icon">🛒</div>
+            </div>
+            <div class="card-title">Продавец на Wildberries</div>
+            <div class="card-desc">Станьте успешным продавцом на Wildberries: путь от нуля до первой продажи и поставки. Полный цикл запуска бизнеса.</div>
+            <div class="card-meta">
+            <div class="card-meta-row">Длительность: <span>2 месяца</span></div>
+            <div class="card-meta-row">Наставник: <span>Команда TOJIKONSMART</span></div>
+            </div>
+            <div class="card-footer">
+            <div class="card-price">от 19 990 руб</div>
+            <a href="https://wa.me/79269261946" class="card-btn">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <div class="course-card" data-tabs="all wb">
+            <div class="card-top">
+            <span class="card-badge open">Запись открыта</span>
+            <div class="card-icon">🧭</div>
+            </div>
+            <div class="card-title">Наставничество по WB</div>
+            <div class="card-desc">Индивидуальное сопровождение на маркетплейсе Wildberries. Разбираем ваш магазин, выстраиваем стратегию роста.</div>
+            <div class="card-meta">
+            <div class="card-meta-row">Длительность: <span>2 месяца</span></div>
+            <div class="card-meta-row">Команда: <span>TOJIKONSMART</span></div>
+            </div>
+            <div class="card-footer">
+            <div class="card-price">от 29 990 руб</div>
+            <a href="https://wa.me/79269261946" class="card-btn">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <div class="course-card" data-tabs="all services">
+            <div class="card-top">
+            <span class="card-badge open">Срок: от 1 дня</span>
+            <div class="card-icon">👤</div>
+            </div>
+            <div class="card-title">Подбор менеджера WB</div>
+            <div class="card-desc">Готовые специалисты для вашего бизнеса на Wildberries с подтверждёнными навыками и гарантией результата.</div>
+            <div class="card-meta">
+            <div class="card-meta-row">Эксперт: <span>Команда TOJIKONSMART</span></div>
+            </div>
+            <div class="card-footer">
+            <div class="card-price">от 990 руб</div>
+            <a href="https://wa.me/79269261946" class="card-btn">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <div class="course-card" data-tabs="all services">
+            <div class="card-top">
+            <span class="card-badge open">Срок: 1 день</span>
+            <div class="card-icon">🔍</div>
+            </div>
+            <div class="card-title">Аудит карточки на WB</div>
+            <div class="card-desc">Аудит выявит слабые места и точки роста. Анализируем индексацию, позиции в поиске, фото, контент, цену, отзывы.</div>
+            <div class="card-meta">
+            <div class="card-meta-row">Эксперт: <span>Команда TOJIKONSMART</span></div>
+            <div class="card-meta-row">Срок: <span>1 день</span></div>
+            </div>
+            <div class="card-footer">
+            <div class="card-price">14 990 руб</div>
+            <a href="https://wa.me/79269261946" class="card-btn">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <div class="course-card" data-tabs="all services">
+            <div class="card-top">
+            <span class="card-badge open">Срок: 3 дня</span>
+            <div class="card-icon">🗺️</div>
+            </div>
+            <div class="card-title">Поиск ниши</div>
+            <div class="card-desc">Вы получите три проанализированные ниши разных категорий, подобранные в рамках вашего бюджета и предпочтений.</div>
+            <div class="card-meta">
+            <div class="card-meta-row">Эксперт: <span>Команда TOJIKONSMART</span></div>
+            </div>
+            <div class="card-footer">
+            <div class="card-price">9 990 руб</div>
+            <a href="https://wa.me/79269261946" class="card-btn">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <div class="course-card" data-tabs="all free">
+            <div class="card-top">
+            <span class="card-badge free">Бесплатно</span>
+            <div class="card-icon">🎁</div>
+            </div>
+            <div class="card-title">Бесплатный вводный урок</div>
+            <div class="card-desc">Узнайте всё о торговле на маркетплейсах за 7 дней. Пошаговый мини-курс — разберись с нуля и сделай первые шаги без вложений.</div>
+            <div class="card-meta">
+            <div class="card-meta-row">Длительность: <span>7 дней</span></div>
+            <div class="card-meta-row">Наставник: <span>Команда TOJIKONSMART</span></div>
+            </div>
+            <div class="card-footer">
+            <div class="card-price free-price">Бесплатно</div>
+            <a href="https://wa.me/79269261946" class="card-btn">Записаться <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        </div>
+    </div>
+    </section>
+
+    <!-- ===== WHY US ===== -->
+    <section class="why-section" id="about">
+    <div class="container">
+        <div class="section-header">
+        <div class="section-tag">💡 Почему мы</div>
+        <h2 class="section-title">Академия TOJIKONSMART</h2>
+        <p class="section-sub">Мы помогаем таджикоязычному сообществу выйти на маркетплейсы и зарабатывать</p>
+        </div>
+        <div class="why-grid">
+        <div class="why-card">
+            <div class="why-icon">🇹🇯</div>
+            <div class="why-title">На родном языке</div>
+            <div class="why-desc">Обучаем на таджикском и русском языках — никаких языковых барьеров на пути к бизнесу.</div>
+        </div>
+        <div class="why-card">
+            <div class="why-icon">🧑‍🏫</div>
+            <div class="why-title">Реальные наставники</div>
+            <div class="why-desc">Все преподаватели — действующие продавцы с многолетним опытом продаж на Wildberries и Ozon.</div>
+        </div>
+        <div class="why-card">
+            <div class="why-icon">🛡️</div>
+            <div class="why-title">Гарантия результата</div>
+            <div class="why-desc">Если после обучения вы не сделаете первую продажу — вернём деньги. Мы уверены в своей программе.</div>
+        </div>
+        <div class="why-card">
+            <div class="why-icon">🔄</div>
+            <div class="why-title">Поддержка после курса</div>
+            <div class="why-desc">Закрытый чат выпускников, разборы кейсов и постоянные обновления материалов — бесплатно навсегда.</div>
+        </div>
+        <div class="why-card">
+            <div class="why-icon">📊</div>
+            <div class="why-title">Практика с первого дня</div>
+            <div class="why-desc">Никакой воды — только реальные задания, разборы магазинов и работа с настоящими товарами.</div>
+        </div>
+        <div class="why-card">
+            <div class="why-icon">🌐</div>
+            <div class="why-title">Онлайн-формат</div>
+            <div class="why-desc">Учитесь из любой точки мира в удобное время. Доступ к записям на весь период обучения.</div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ===== PARTNERS ===== -->
+    <section class="partners-section" id="partners">
+    <div class="container">
+        <p class="partners-title">Наши партнёры и инструменты</p>
+        <div class="partners-track-wrap">
+        <div class="partners-track">
+            <div class="partner-card">MarketGuru</div>
+            <div class="partner-card">MPStats</div>
+            <div class="partner-card">Marpla</div>
+            <div class="partner-card">TrueStats</div>
+            <div class="partner-card">Точка Банк</div>
+            <div class="partner-card">Т-Банк</div>
+            <div class="partner-card">Wildberries</div>
+            <div class="partner-card">Ozon</div>
+            <!-- дубль для бесконечной прокрутки -->
+            <div class="partner-card">MarketGuru</div>
+            <div class="partner-card">MPStats</div>
+            <div class="partner-card">Marpla</div>
+            <div class="partner-card">TrueStats</div>
+            <div class="partner-card">Точка Банк</div>
+            <div class="partner-card">Т-Банк</div>
+            <div class="partner-card">Wildberries</div>
+            <div class="partner-card">Ozon</div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="reviews-section" id="reviews">
+    <div class="container">
+        <div class="section-header">
+        <div class="section-tag">⭐ Отзывы</div>
+        <h2 class="section-title">Что говорят студенты</h2>
+        <p class="section-sub">Реальные результаты наших выпускников</p>
+        </div>
+        <div class="reviews-grid">
+        <div class="review-card">
+            <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">Прошёл курс «Продавец на WB» — через 3 месяца мой оборот составил 800 000 руб в месяц. Наставники объясняют всё доступно, поддерживают даже после окончания курса.</p>
+            <div class="review-author">
+            <div class="review-avatar">Ф</div>
+            <div>
+                <div class="review-name">Фаррух Назаров</div>
+                <div class="review-course">Продавец на Wildberries</div>
+            </div>
+            </div>
+        </div>
+        <div class="review-card">
+            <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">До курса вообще не понимал что такое маркетплейс. Сейчас у меня 2 магазина на WB и Ozon. То что обучают на родном языке — огромный плюс, намного легче усваивать.</p>
+            <div class="review-author">
+            <div class="review-avatar">Д</div>
+            <div>
+                <div class="review-name">Давлат Рахимов</div>
+                <div class="review-course">Наставничество по WB</div>
+            </div>
+            </div>
+        </div>
+        <div class="review-card">
+            <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">Заказала аудит карточки — выявили 11 ошибок, которые я не замечала 8 месяцев. После исправлений продажи выросли на 40% за 2 недели. Очень рекомендую!</p>
+            <div class="review-author">
+            <div class="review-avatar">М</div>
+            <div>
+                <div class="review-name">Мадина Юсупова</div>
+                <div class="review-course">Аудит карточки WB</div>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section id="blog">
+    <div class="container">
+        <div class="section-header">
+        <div class="section-tag">📚 Блог</div>
+        <h2 class="section-title">Полезный контент</h2>
+        <p class="section-sub">Статьи, разборы и новости для продавцов</p>
+        </div>
+        <div class="blog-grid">
+        <a href="#" class="blog-card">
+            <div class="blog-thumb">📦</div>
+            <div class="blog-content">
+            <span class="blog-tag">Wildberries</span>
+            <div class="blog-title">Как выбрать нишу на WB в 2025 году: пошаговый разбор</div>
+            <div class="blog-date">14 мая 2025</div>
+            </div>
+        </a>
+        <a href="#" class="blog-card">
+            <div class="blog-thumb">📊</div>
+            <div class="blog-content">
+            <span class="blog-tag">Аналитика</span>
+            <div class="blog-title">Топ-5 инструментов аналитики для маркетплейсов: сравниваем</div>
+            <div class="blog-date">7 мая 2025</div>
+            </div>
+        </a>
+        <a href="#" class="blog-card">
+            <div class="blog-thumb">🏷️</div>
+            <div class="blog-content">
+            <span class="blog-tag">Честный знак</span>
+            <div class="blog-title">Маркировка «Честный знак» с 1 марта 2025: новые требования</div>
+            <div class="blog-date">28 апреля 2025</div>
+            </div>
+        </a>
+        </div>
+    </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-section">
+    <h2>Начни зарабатывать<br>на маркетплейсах сегодня</h2>
+    <p>Запишись на бесплатный вводный урок — без рисков, без обязательств</p>
+    <div class="cta-btns">
+        <a href="https://wa.me/79269261946" class="btn-white"><i class="fa-brands fa-whatsapp"></i> Написать в WhatsApp</a>
+        <a href="https://t.me/tojikonwb" class="btn-outline-white"><i class="fa-brands fa-telegram"></i> Telegram-канал</a>
+    </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-top">
+        <div class="footer-brand">
+            <a href="#" class="logo"><span>TOJIKON</span>SMART</a>
+            <p>Академия онлайн-торговли для таджикоязычного сообщества. Обучаем зарабатывать на маркетплейсах с нуля.</p>
+            <div class="footer-socials">
+            <a href="https://t.me/tojikonwb" target="_blank" class="footer-social-btn"><i class="fa-brands fa-telegram"></i></a>
+            <a href="https://wa.me/79269261946" target="_blank" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://vk.com/tswb_marketplace" target="_blank" class="footer-social-btn"><i class="fa-brands fa-vk"></i></a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Навигация</h4>
+            <a href="#courses">Курсы</a>
+            <a href="#services">Услуги</a>
+            <a href="#about">О нас</a>
+            <a href="#reviews">Отзывы</a>
+        </div>
+        <div class="footer-col">
+            <h4>Услуги</h4>
+            <a href="#">Аудит карточки</a>
+            <a href="#">Поиск ниши</a>
+            <a href="#">Подбор менеджера</a>
+            <a href="#">Честный знак</a>
+        </div>
+        <div class="footer-col">
+            <h4>Контакты</h4>
+            <a href="tel:+79269261946">+7 926 926-19-46</a>
+            <a href="https://wa.me/79269261946">WhatsApp</a>
+            <a href="https://t.me/tojikonwb">Telegram</a>
+            <a href="#">Асфальтовая ул. 21к2</a>
+        </div>
+        </div>
+        <div class="footer-bottom">
+        <div class="footer-copy">© 2025 TOJIKONSMART — Академия онлайн-торговли</div>
+        <div class="footer-links">
+            <a href="#">Договор оферты</a>
+            <a href="#">Политика конфиденциальности</a>
+        </div>
+        </div>
+    </div>
+    </footer>
+
+    <!-- ===== FLOATING WHATSAPP ===== -->
+    <a href="https://wa.me/79269261946" target="_blank" class="float-wa">
+    <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Скрипты -->
+    <script src="script.js"></script>
+
+    </body>
+    </html>
